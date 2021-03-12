@@ -32,5 +32,7 @@
 * PowerShell uses Pester for Unit Testing. PSScript Analyzer is a good linter for PowerShell
 * Python uses assertions with the unittest package.
 
+## Terraform v Ansible
+
 * Terraform - Infrastructure-as-Code, creating the environment
 * Ansible - Configuration Management
