@@ -23,8 +23,9 @@
 * Object Oriented (OOP) - Used to structure a program into simple pieces of code
 * Procedural Programming - A set of steps. Imperative
 * Functional Programming - Like a Math Function. Declarative. 
-* Idempotence
-* Regression testing
-* Unit testing
-* Mock testing
+* Idempotence - Making the same call without the result changing
+* Regression testing - Test to confirm that code hasn't affected existing features
+* Unit testing - tests functionality of a specific piece of code
+* Mock testing - approach to unit testing which allows for assertions. Like a confirmation of output.
+* Linting - checking code for syntax correctness. Static code analysis tool used to flag programming errors, bugs, stylistic errors, and suspicious constructs.
 
