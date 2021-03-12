@@ -67,8 +67,16 @@ Version/Source Control:
 * Everyone is aware
 * NB: Always have Prod level code reviewed!
 
+Centralized Version Control:
+
+* One Server
+* Everyone uses the same code
+* Very hard to collaborate
+
 Distributed Version control:
 
+* Most Popular
+* Creates multiple branches, pulls requests and collaborate
 * GitHub
 
 CI/CD:
@@ -76,5 +84,32 @@ CI/CD:
 * Build, test, and create an artifact out of the code to be used in deployment
 * Deploy the code simply
 
+Continuous Delivery - code is deployed manually or on a schedule
+
+Continuous Deployment - code is auto-deployed after passing through the CI process
+
+![](https://user-images.githubusercontent.com/80047500/110969833-09817200-8351-11eb-9dd2-272414cbb2eb.png)
+
+Books to Read!!
+
+1. The Phoenix Project (I've read this one already)
+2. The DevOps Handbook (Ordered from Amazon!)
+3. Accelerate (Ordered from Amazon!)
 
 
+Mike Pfeiffer presented some extremely important non-technical points that are essential in succeeding in a high performing team:
+
+* Leadership and communication are going to be the bridge to success.
+* Need to be able to effectively convey a message in a meeting/interview.
+* The right culture of the company is key. Audit the culture of the company:
+* * What problem are they trying to solve?
+* * What is their vision?
+* * What is their mission, is it documented?
+* * Do they document their principles?
+* Need to really think about what company I want to work at - research them.
+* Essential to have, and be able to communicate, my own vision and to define my principles to live by.
+* NB: Successful people don't do stuff that doesn't work!
+* Need to have a plan of where I see my career in 5 to 10 years.
+* Be a high performing team player!
+
+![](https://user-images.githubusercontent.com/80047500/110972373-d4c2ea00-8353-11eb-8ca9-38ac3be5d593.png)
