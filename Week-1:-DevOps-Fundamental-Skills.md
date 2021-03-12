@@ -1,3 +1,5 @@
+# Lecture
+
 Mike Pfeiffer opened the lecture with the following advice:
 
 1. **Don't Panic!!**
@@ -113,3 +115,15 @@ Mike Pfeiffer presented some extremely important non-technical points that are e
 * Be a high performing team player!
 
 ![](https://user-images.githubusercontent.com/80047500/110972373-d4c2ea00-8353-11eb-8ca9-38ac3be5d593.png)
+
+# Labs
+
+Project 1 - Set up Github Account
+
+Project 2 - Set up Azure Account
+
+Project 3 - Set up AWS Account
+
+Project 4 - Set up a project in Github
+
+Project 5 - Set up first GitHub Action
