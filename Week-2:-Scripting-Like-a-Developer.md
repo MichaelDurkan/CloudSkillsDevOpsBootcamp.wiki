@@ -29,5 +29,8 @@
 * Mock testing - approach to unit testing which allows for assertions. Like a confirmation of output.
 * Linting - checking code for syntax correctness. Static code analysis tool used to flag programming errors, bugs, stylistic errors, and suspicious constructs.
 
-* PowerShell uses Pester for Unit Testing
+* PowerShell uses Pester for Unit Testing. PSScript Analyzer is a good linter for PowerShell
 * Python uses assertions with the unittest package.
+
+* Terraform - Infrastructure-as-Code, creating the environment
+* Ansible - Configuration Management
