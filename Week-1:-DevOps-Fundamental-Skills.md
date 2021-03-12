@@ -58,7 +58,23 @@ Command-Line (CLI):
 * AWS CLI
 * CLI tool is just a middleman to an API
 
+Version/Source Control:
 
+* Place to store code
+* Version control == manage versions
+* Collaboration
+* Less bugs
+* Everyone is aware
+* NB: Always have Prod level code reviewed!
+
+Distributed Version control:
+
+* GitHub
+
+CI/CD:
+
+* Build, test, and create an artifact out of the code to be used in deployment
+* Deploy the code simply
 
 
 
