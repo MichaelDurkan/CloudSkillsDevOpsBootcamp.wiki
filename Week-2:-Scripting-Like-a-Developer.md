@@ -36,3 +36,11 @@
 
 * Terraform - Infrastructure-as-Code, creating the environment
 * Ansible - Configuration Management
+
+# Labs
+
+## Prerequisites
+
+* Dev/Work Machine
+* Azure Account
+* AWS Account
