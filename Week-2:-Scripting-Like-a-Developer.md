@@ -51,3 +51,4 @@
 * Install Visual Studio Code - https://code.visualstudio.com/
 * Install the PowerShell extension. Create a test.ps1 file
 * Install the Python extension. Create a test2.py file
+
