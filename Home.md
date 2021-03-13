@@ -7,3 +7,5 @@ This will document my progress week by week and create a knowledge base that I c
 Each Week will have its own dedicated page:
 
 [Week 1: DevOps Fundamental Skills](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-1:-DevOps-Fundamental-Skills)
+
+[Week 2: Scripting Like a Developer](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-2:-Scripting-Like-a-Developer)
