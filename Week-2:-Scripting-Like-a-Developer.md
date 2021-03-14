@@ -52,3 +52,15 @@
 * Install the PowerShell extension. Create a test.ps1 file
 * Install the Python extension. Create a test2.py file
 
+## Project 2: Reusable and clean Python Code
+
+* Install Python3 from MS Store, and associate this as Interpreter Path in VS Code
+* Install boto3 using pip
+
+## Project 3: Reusable and clean PowerShell Code
+
+* Install AZ PowerShell Module
+
+
+
+
