@@ -61,6 +61,14 @@
 
 * Install AZ PowerShell Module
 
+## Project 4: Linting in PowerShell and Python
+
+* Install pylint for Python Linting
+* Install PSScriptAnalyzer for PowerShell Linting
+
+## Project 5: Testing in PowerShell and Python
+
+* Install Pester for PowerShell
 
 
 
