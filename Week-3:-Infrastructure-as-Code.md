@@ -18,3 +18,10 @@
 * Faster DR
 * Improved speed of troubleshooting
 * Governance and Security
+
+## Self Service Infrastructure:
+
+* Businesses what users to be able to get their own infra/servers without having to engage with ops.
+* There is a big cost upfront for time to write the IaC but payoff comes after in the long-run.
+
+
