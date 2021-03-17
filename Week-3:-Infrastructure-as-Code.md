@@ -93,5 +93,12 @@
 * resources - Where resources are defined
 * outputs - Allows us to output information after the template is deployed
 
+## Project 2 - Building a Terraform module to create a Virtual Network in AWS
+
+* Go to Terraform.io and download the CLI.
+* Extract the file to a folder, and then create an Environment Variable that points to it.
+* Open PowerShell and run ```terraform version ``` to make sure it is installed.
+
+### Terraform is platform-agnostic
 
 
