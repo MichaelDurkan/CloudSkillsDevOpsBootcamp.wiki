@@ -71,3 +71,27 @@
 * Integration Testing - Testing the functionality between two or more units
 * End-to-End Testing - Testing an entire infrastructure from the ground up
 
+# Projects
+
+## Prerequisites
+
+* Dev Machine
+* Azure Account with CLI installed
+* AWS Account with CLI Installed
+
+## Project 1 - Build an ARM Template for VM Deployment in Azure
+
+* Install ARM Extension in VS Code
+
+### Components of an ARM template
+
+* $schema - Schema version of the ARM template
+* contentVersion - Hasn't changed since ARM templates went GA
+* parameters - Allows us to customize input to pass into ARM templates
+* functions - Allows us to define custom functions that can be reused
+* variables - Temporary storage of a value you want to use
+* resources - Where resources are defined
+* outputs - Allows us to output information after the template is deployed
+
+
+
