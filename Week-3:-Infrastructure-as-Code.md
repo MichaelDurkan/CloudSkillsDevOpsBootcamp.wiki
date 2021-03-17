@@ -99,7 +99,3 @@
 * Extract the file to a folder, and then create an Environment Variable that points to it.
 * Open PowerShell and run ```terraform version ``` to make sure it is installed.
 * Install the Hashicorp Terraform extension in VS Code
-
-### Terraform is platform-agnostic
-
-
