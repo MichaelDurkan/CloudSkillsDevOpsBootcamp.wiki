@@ -11,3 +11,5 @@ Each Week will have its own dedicated page:
 [Week 2: Scripting Like a Developer](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-2:-Scripting-Like-a-Developer)
 
 [Week 3: Infrastructure as Code](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-3:-Infrastructure-as-Code)
+
+[Week 4: GitHub and Source Control](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-4:-GitHub-and-Source-Control)
