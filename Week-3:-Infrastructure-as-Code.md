@@ -110,7 +110,7 @@
 * Install Go on your machine - [https://golang.org/doc/install](https://golang.org/doc/install)
 * From PowerShell, run ```go version``` to display the version and confirm that Go is installed
 
-Project 4 - Azure Bicep
+## Project 4 - Azure Bicep
 
 * Bicep acts as a compiler for JSON files
 * Install Bicep from Microsoft
