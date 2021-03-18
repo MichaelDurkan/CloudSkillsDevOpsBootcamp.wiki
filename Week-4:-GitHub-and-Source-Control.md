@@ -25,4 +25,10 @@
 * Commit often
 * Test before committing - put all of your tests into the CI process
 
+## Git Branching
 
+* A branch is a scope of work
+* Gitflow - explains how branches should be named
+* Master/Main - Source of Truth, this is production code
+* Develop - Staging environment, what is about to be put into production
+* Feature - Every single feature gets merged into the develop branch
