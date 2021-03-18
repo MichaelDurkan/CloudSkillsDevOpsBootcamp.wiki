@@ -20,6 +20,9 @@
 ## Source Control Best Practices
 
 * Don't commit passwords/secrets
-* Write good commit messages
+* Write good commit messages - they need to make sense to others in the team
 * Branching best practices
 * Commit often
+* Test before committing - put all of your tests into the CI process
+
+
