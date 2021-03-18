@@ -105,3 +105,6 @@
 * ```terraform apply``` - runs ```terraform plan``` first, and then once you confirm it will deploy the resources
 * ```terraform destroy ``` - tears down the deployed resources
 
+## Project 3 - Testing infrastructure-as-code
+
+* Install Go on your machine - [https://golang.org/doc/install](https://golang.org/doc/install)
