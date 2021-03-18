@@ -113,5 +113,6 @@
 ## Project 4 - Azure Bicep
 
 * Bicep acts as a compiler for JSON files
+* Documentation - [https://github.com/Azure/bicep](https://github.com/Azure/bicep)
 * Install Bicep from Microsoft
 * Install Bicep VS Code extension
