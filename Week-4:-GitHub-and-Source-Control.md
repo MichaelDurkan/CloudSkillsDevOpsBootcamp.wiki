@@ -1,0 +1,25 @@
+# Lecture
+
+## Why Source Control?
+
+* Track and Manage changes to code
+* No longer storing code locally
+* Source of truth
+
+## Protect the Code
+
+* Code Reviews - all code in source control should be reviewed by someone else
+* Pull Requests - not all code needs to be committed to the repository immediately
+* Rollbacks - 
+
+## Version Control
+
+* Manages a version of the code
+* Allows for comparisons and differences
+
+## Source Control Best Practices
+
+* Don't commit passwords/secrets
+* Write good commit messages
+* Branching best practices
+* Commit often
