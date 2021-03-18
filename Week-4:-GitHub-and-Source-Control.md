@@ -29,6 +29,6 @@
 
 * A branch is a scope of work
 * Gitflow - explains how branches should be named
-* Master/Main - Source of Truth, this is production code
-* Develop - Staging environment, what is about to be put into production
-* Feature - Every single feature gets merged into the develop branch
+* Master/Main - Source of Truth, this is production code. Should only be one Master/Main branch.
+* Develop - Staging environment, what is about to be put into production. Should only be one Develop branch.
+* Feature - Every single feature gets merged into the develop branch. Can have multiple Feature branches.
