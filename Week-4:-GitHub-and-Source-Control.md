@@ -32,3 +32,12 @@
 * Master/Main - Source of Truth, this is production code. Should only be one Master/Main branch.
 * Develop - Staging environment, what is about to be put into production. Should only be one Develop branch.
 * Feature - Every single feature gets merged into the develop branch. Can have multiple Feature branches.
+
+# Projects
+
+## Prerequisites
+
+* GitHub Account
+* Visual Studio Code
+
+## Project 1 - Visual Studio Code with Git and Github
