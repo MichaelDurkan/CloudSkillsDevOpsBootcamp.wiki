@@ -40,4 +40,10 @@
 * GitHub Account
 * Visual Studio Code
 
-## Project 1 - Visual Studio Code with Git and Github
+### Project 1 - Visual Studio Code with Git and Github
+
+
+### Project 2 - Working through push conflicts
+
+
+### Project 3 - Contributing to an open source project
