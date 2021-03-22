@@ -42,8 +42,12 @@
 
 ### Project 1 - Visual Studio Code with Git and Github
 
+* VS Code contains built-in Source Control
+* We can see history of Commits, File History, Branches
+* There are multiple Git extensions available in VS Code
 
 ### Project 2 - Working through push conflicts
 
+* Merge Conflicts 
 
 ### Project 3 - Contributing to an open source project
