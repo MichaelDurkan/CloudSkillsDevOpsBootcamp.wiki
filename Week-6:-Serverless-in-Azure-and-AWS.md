@@ -28,3 +28,9 @@
 
 * Frontend Code
 * Supports multiple languages
+
+## AWS Fargate
+
+* Elastic Container Service
+* Elastic Container Registry
+* Elastic Kubernetes Service
