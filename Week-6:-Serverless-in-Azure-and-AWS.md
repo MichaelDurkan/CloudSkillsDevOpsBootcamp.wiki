@@ -6,6 +6,20 @@
 * Focus on the Code
 * Smaller footprint
 
+## Pros and Cons
+
+### Pros
+
+* No infra to manage
+* Highly scalable
+* Pay for what you use
+
+### Cons
+
+* Data isn't stored
+* Vendor lock-in
+* Debugging for sysadmins may be difficult
+
 ## Scalability
 
 * Auto-scaling
@@ -34,3 +48,5 @@
 * Elastic Container Service
 * Elastic Container Registry
 * Elastic Kubernetes Service
+
+
