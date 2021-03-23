@@ -10,10 +10,13 @@
 * .NET Core Application
 * Windows Web App
 * Provide GitHub credentials as this will create a Repo in Github and place our app code and arm templates
+* Code can be changed and re-deployed using GitHib Actions. This is all monitored in Azure
 
 ### Artifact
 
 * Finished packaging of the application
 * Both application and infra code required to deploy are zipped into separate artifacts
+
+
 
 ## 
