@@ -17,6 +17,6 @@
 * Finished packaging of the application
 * Both application and infra code required to deploy are zipped into separate artifacts
 
+## Project 2 - Building without deploying in GitHub Actions
 
-
-## 
+* 
