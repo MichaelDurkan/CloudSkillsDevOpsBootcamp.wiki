@@ -13,3 +13,5 @@ Each Week will have its own dedicated page:
 [Week 3: Infrastructure as Code](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-3:-Infrastructure-as-Code)
 
 [Week 4: GitHub and Source Control](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-4:-GitHub-and-Source-Control)
+
+[Week 5: Continuous Integration, Continuous Deploy, and Continuous Delivery](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-5:-Continuous-Integration,-Continuous-Deploy,-and-Continuous-Delivery)
