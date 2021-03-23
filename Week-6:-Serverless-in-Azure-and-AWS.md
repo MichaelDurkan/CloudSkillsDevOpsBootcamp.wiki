@@ -49,4 +49,18 @@
 * Elastic Container Registry
 * Elastic Kubernetes Service
 
+# Projects
+
+## Project 1 - Build an Azure Function App
+
+## Project 2 - Build an Azure App
+
+## Project 3 - Deploy an Azure Web App via CICD in GitHub Actions
+
+## Project 4 - Create a Lambda function
+
+## Project 5 - Security for Serverless apps
+
+## Project 6 - Monitoring Serverless apps in Azure
+
 
