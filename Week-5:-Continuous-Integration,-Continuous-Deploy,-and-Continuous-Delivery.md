@@ -17,6 +17,42 @@ All similar, all use the same concepts:
 * CircleCI
 * TravisCI
 
+## YAML Pipelines
+
+* Most CI/CD Tools give you the ability to use YAML. Learn to use this as opposed to using the GUI
+* YAML can be use to templatize steps in the pipeline
+
+## Securely Storing Secrets
+
+* GitHub Actions
+* Azure DevOps - all managed using Azure KeyVault
+
+## CI/CD is not just for Applications
+
+* Infrastructure
+* Database Administration
+* 3rd Party Artifacts - Packages, executables, and installable software
+
+## Real World Examples
+
+* Golden Images - Use HashiCorp Packer to codify server images for VMware/AWS/Azure/Hyper-V
+* Chocolatey - Windows Packaging Tool
+* ESXi Hosts
+* Docker Containers
+
+## Tips and Tricks
+
+* Use pipeline templates for common code
+* For CI, speed is key. 
+* Secure your pipelines
+
+## How to Get Started
+
+* Be creative, think of a repetitive task and apply CI/CD to it
+* Use on-prem agents
+* Store scripts in version control - write scripts -> run scripts -> evaluate scripts -> report results
+* Start Slow
+
 # Projects
 
 ## Project 1 - Deploying a C# web app via Azure DevOps
