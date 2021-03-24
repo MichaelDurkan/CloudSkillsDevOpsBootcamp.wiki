@@ -1,5 +1,21 @@
 # Lecture
 
+## Difference between CI, CD, and CD
+
+* Continuous Integration – Automating the process of merging code back into master
+* Continuous Delivery – Extending CI by deploying new merged code into the environment for testing, qa, and production
+* Continuous Deployment – Extending continuous delivery by removing human intervention from the CI/CD process.
+
+## Which Tool to Use?
+
+All similar, all use the same concepts:
+
+* Azure DevOps
+* Github Actions
+* AWS Code Deploy
+* Jenkins
+* CircleCI
+* TravisCI
 
 # Projects
 
