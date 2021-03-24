@@ -15,3 +15,5 @@ Each Week will have its own dedicated page:
 [Week 4: GitHub and Source Control](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-4:-GitHub-and-Source-Control)
 
 [Week 5: Continuous Integration, Continuous Deploy, and Continuous Delivery](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-5:-Continuous-Integration,-Continuous-Deploy,-and-Continuous-Delivery)
+
+[Week 6: Serverless in Azure and AWS](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-6:-Serverless-in-Azure-and-AWS)
