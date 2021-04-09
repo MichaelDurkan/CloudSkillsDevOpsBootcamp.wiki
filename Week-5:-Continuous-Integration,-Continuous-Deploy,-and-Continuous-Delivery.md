@@ -73,6 +73,21 @@ All similar, all use the same concepts:
 
 * Fork - takes a copy of another users GitHub repo into your own GitHub account
 
+### Example GitHub Commands
+
+```git clone https://github.com/MichaelDurkan/ci-pythonapp.git``` - Clones a GitHub repository locally
+
+```git checkout -b "feature/updatewebpage"``` - Creates a new "feature" branch
+
+```git status``` - Checks what branch we are in and also if any changes need to be committed
+
+```git config --global user.email durkanm@gmail.com``` - This command authenticates you from your local machine into GitHub allowing you to push changes
+
+```git commit -m "Updated Webpage"``` - Commits the code with a message
+
+```git push --set-upstream origin feature/updatewebpage``` - Pushes the new branch back to the GitHub repository
+
+
 ## Project 3 - Deploying Terraform using GitHub Actions
 
 *
