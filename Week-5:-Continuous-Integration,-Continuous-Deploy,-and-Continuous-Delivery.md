@@ -90,8 +90,6 @@ All similar, all use the same concepts:
 
 ## Project 3 - Deploying Terraform using GitHub Actions
 
-*
-
 ## Project 4 - Setting up Continuous Monitoring
 
 ## Project 5 - Artifacts and Packages in CICD
