@@ -49,6 +49,12 @@
 * Elastic Container Registry
 * Elastic Kubernetes Service
 
+## GKE Autopilot
+
+* Serverless Kubernetes
+* No nodes need to be managed
+* Billed per pod
+
 # Projects
 
 ## Project 1 - Build an Azure Function App
