@@ -60,6 +60,7 @@
 ## Project 1 - Build an Azure Function App
 
 * Create a re-usable PowerShell Function which will create an Azure Function App 
+* We then add a HTTP trigger, and modify the PowerShell Code contained in the HTTP Trigger to output onto the screen
 
 ## Project 2 - Build an Azure App
 
