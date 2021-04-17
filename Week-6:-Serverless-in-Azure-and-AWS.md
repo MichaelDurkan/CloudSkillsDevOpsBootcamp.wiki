@@ -64,6 +64,13 @@
 
 ## Project 2 - Build an Azure App
 
+* Create an Azure Web App. The steps involved in this are:
+
+1. Create an App Service using a Terraform module in VS Code.
+2. Connect to GitHub Repo to deploy a Java SDK Web App
+3. The Java App can be used with CI/CD, any changes to the main branch will automatically redeploy
+
+
 ## Project 3 - Deploy an Azure Web App via CICD in GitHub Actions
 
 ## Project 4 - Create a Lambda function
