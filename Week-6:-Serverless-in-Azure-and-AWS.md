@@ -59,6 +59,8 @@
 
 ## Project 1 - Build an Azure Function App
 
+* Create a re-usable PowerShell Function which will create an Azure Function App 
+
 ## Project 2 - Build an Azure App
 
 ## Project 3 - Deploy an Azure Web App via CICD in GitHub Actions
