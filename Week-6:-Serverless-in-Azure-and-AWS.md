@@ -73,6 +73,8 @@
 
 ## Project 3 - Deploy an Azure Web App via CICD in GitHub Actions
 
+This project deploys the same Java Web App that was deployed in project 2, but this time it will be done using GitHub Actions
+
 ## Project 4 - Create a Lambda function
 
 ## Project 5 - Security for Serverless apps
