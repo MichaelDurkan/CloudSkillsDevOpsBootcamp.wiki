@@ -77,6 +77,8 @@ This project deploys the same Java Web App that was deployed in project 2, but t
 
 ## Project 4 - Create a Lambda function
 
+* As a prerequisite, you need to install Node.js and NPM from [here](https://nodejs.org/en/download/). This will also install Chocolatey
+
 ## Project 5 - Security for Serverless apps
 
 ## Project 6 - Monitoring Serverless apps in Azure
