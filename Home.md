@@ -17,3 +17,5 @@ Each Week will have its own dedicated page:
 [Week 5: Continuous Integration, Continuous Deploy, and Continuous Delivery](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-5:-Continuous-Integration,-Continuous-Deploy,-and-Continuous-Delivery)
 
 [Week 6: Serverless in Azure and AWS](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-6:-Serverless-in-Azure-and-AWS)
+
+[Week 7: Security in Azure and AWS](https://github.com/MichaelDurkan/CloudSkillsDevOpsBootcamp/wiki/Week-7:-Security-in-Azure-and-AWS)
