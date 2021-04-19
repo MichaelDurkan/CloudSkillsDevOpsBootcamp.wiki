@@ -70,3 +70,9 @@
 * Get familiar with Cloud IAM and Secret Stores
 * Use 3rd Party tools to help
 * Shift left
+
+## AZSK
+
+* [Secure DevOps Kit for Azure](https://azsk.azurewebsites.net)
+* ARM Template Scanning
+* PS scripts that routinely scan Azure environment for errors/misconfiguration
